@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Life</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2>📚 My Study Life</h2>
+
+            <ul>
+
+                <li onclick="scrollToSection('dashboardSection')">
+                    Dashboard
+                </li>
+
+                <li onclick="scrollToSection('goalSection')">
+                    Goals 
+                </li>
+
+                <li onclick="scrollToSection('taskSection')">
+                    Tasks
+                </li>
+
+                <li onclick="scrollToSection('analyticsSection')">
+                     Analytics
+                </li>
+
+                <li onclick="scrollToSection('settingsSection')">
+                    Settings
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+
+        <div class="main-content" id="dashboardSection"> 
+
+            <h1>Study Dashboard</h1>
+            
+            <!-- STUDY GOAL SECTION -->
+
+            <div class="task-section" id="goalSection">
+
+                <h2>Select Today's Study Goal</h2>
+
+                <div class="goal-buttons">
+
+                    <button onclick="setStudyGoal('Easy', 3)">
+                        Easy Study
+                    </button>
+
+                    <button onclick="setStudyGoal('Moderate', 6)">
+                        Moderate Study
+                    </button>
+
+                    <button onclick="setStudyGoal('Focused', 9)">
+                        Focused Study
+                    </button>
+
+                    <button onclick="setStudyGoal('Extreme', 15)">
+                        Extreme Study
+                    </button>
+
+                </div>
+
+                <br>
+
+                <p id="goalDisplay">
+                     No Study Goal Selected
+                </p>
+
+                <br>
+
+                <button onclick="clearStudyGoal()">
+                     Clear Goal
+                </button>
+
+            </div>
+            <!-- CARDS -->
+            <div class="cards">
+
+    <!-- TOTAL STUDY TIME -->
+    <div class="card">
+        <h3>Total Study Time</h3>
+
+        <p id="studyTime">
+            0 Minutes
+        </p>
+    </div>
+
+    <!-- TASK COUNT -->
+    <div class="card">
+        <h3>Total Tasks</h3>
+
+        <p id="taskCount">
+            0 Tasks
+        </p>
+    </div>
+
+    <!-- PRODUCTIVITY -->
+    <div class="card">
+        <h3>Productivity</h3>
+
+        <p id="productivity">
+            0%
+        </p>
+    </div>
+
+</div>
+<!-- TIMER SECTION -->
+
+<div class="task-section">
+
+    <h2>Study Timer</h2>
+
+    <p id="timerDisplay">
+        00:00:00
+    </p>
+
+    <!-- GOAL PROGRESS -->
+
+    <div class="progress-container">
+
+        <div id="progressBar">
+
+        </div>
+
+    </div>
+
+    <p id="progressText">
+
+        0 / 0 hrs completed
+
+    </p>
+
+    <br>
+
+    <button onclick="startStudyTimer()">
+        Start Study
+    </button>
+
+    <button onclick="stopStudyTimer()">
+        Stop Study
+    </button>
+
+    <button onclick="resetStudyTimer()">
+        Reset Timer
+    </button>
+
+    <button onclick="startNewDay()">
+        Start New Day
+    </button>
+
+</div>
+    <!-- ANALYTICS CHART -->
+
+<div class="task-section" id="analyticsSection">
+
+    <h2>Study Analytics</h2>
+
+    <canvas id="studyChart"></canvas>
+
+</div>
+
+    <!-- STUDY HISTORY -->
+
+<div class="task-section">
+
+    <h2>Study History</h2>
+
+    <div id="historyContainer">
+
+        No Study History Yet
+
+    </div>
+
+</div>
+
+           <!-- TASK SECTION -->
+<div class="task-section" id="taskSection">
+
+    <h2>Today's Tasks</h2>
+
+    <!-- INPUT AREA -->
+    <div class="task-input-area">
+
+        <input type="text"
+               id="taskInput"
+               placeholder="Enter your study task">
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+    </div>
+
+    <!-- TASK LIST -->
+    <ul id="taskList">
+
+    </ul>
+
+</div>
+
+    <!-- SETTINGS SECTION -->
+
+<div class="task-section" id="settingsSection">
+
+    <h2>Settings</h2>
+
+    <p>
+        
+        For any suggestions, issues, or guidance regarding the platform,
+
+        feel free to contact:
+
+        <br><br>
+
+        📞 Ashutosh Kumar — 7979745036
+
+    </p>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Developed by Ashutosh Kumar
+
+        | IIT Patna
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
